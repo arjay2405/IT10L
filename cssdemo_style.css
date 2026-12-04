@@ -1,0 +1,27 @@
+
+ .title {
+     color: pink;
+     background-color: black
+ }
+
+ h1 {
+     color: blue;
+ }
+
+ div {
+     width: 300px;
+     border: 1px solid black;
+     padding: 10px 20px 30px 40px;
+     margin: 10px 20px 30px 40px;
+     display: inline-block;
+ }
+ .container{
+    background-color: chocolate;
+    
+ }
+ .container2{
+    background-color: darksalmon;
+ }
+ .container p{
+    color: aqua;
+ }
